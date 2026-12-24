@@ -37,7 +37,8 @@ moment to fire at, so it does not get one.
 
 **How does Pupu go on an adventure?**
 Finish three things in a day — activities or to-dos both count — and he sets
-off. He comes home about 30 minutes later with a postcard for your album on Me.
+off. He comes home about 30 minutes later with a postcard for the album in your
+Diary.
 One trip a day.
 
 **How does Pupu learn tricks?**
