@@ -8,27 +8,32 @@ help.
 
 ## Common questions
 
+**Where are Pupu's settings?**
+From Pupu 5.0, tap the gear on the Pupu tab. In earlier versions they are on the
+Me tab. "Pupu's settings" below means that page.
+
 **Where is my data stored?**
 On your iPhone, and in your own private iCloud if you are signed in to iCloud
 (from Pupu 2.6). There is no Pupu account and no Pupu server; nobody but you
-can read it. Me → Your data shows where it is and whether it is synced. See the
-[Privacy Policy](./privacy-policy.md).
+can read it. Pupu's settings → Your data shows where it is and whether it is
+synced. See the [Privacy Policy](./privacy-policy.md).
 
 **How do I move Pupu to a new iPhone?**
 On the old iPhone, open Pupu once with Pupu 2.6 or later, so everything is in
-iCloud (Me → Your data says "In your iCloud"). On the new iPhone, sign in to
-the same iCloud account, install Pupu and open it: it says it is looking for
-your Pupu in iCloud, then opens on your plan, routines, postcards and tricks.
+iCloud (Pupu's settings → Your data says "In your iCloud"). On the new iPhone,
+sign in to the same iCloud account, install Pupu and open it: it says it is
+looking for your Pupu in iCloud, then opens on your plan, routines, postcards
+and tricks, and from Pupu 5.0 his garden too.
 
 **My two iPhones don't match.**
 Check both are signed in to the same iCloud account, with iCloud turned on for
-Pupu (Settings → your name → iCloud), and that Me → Your data → Sync with
-iCloud is on. Then tap Sync now there.
+Pupu (Settings → your name → iCloud), and that Pupu's settings → Your data →
+Sync with iCloud is on. Then tap Sync now there.
 
 **My reminders stopped arriving.**
 Check Settings → Pupu → Notifications on your iPhone. If notification permission
-was turned off there, Pupu switches its reminders off and says so on
-Me → Reminders. Turning them back on there schedules everything again.
+was turned off there, Pupu switches its reminders off and says so in Pupu's
+settings → Reminders. Turning them back on there schedules everything again.
 
 **What can have a reminder?**
 Activities with a start time, and to-dos with a due time — up to six reminders
@@ -44,15 +49,25 @@ One trip a day.
 **How does Pupu learn tricks?**
 Through friendship hearts: the first time you play with him each day, each treat
 you give him, and each postcard he brings home. Hearts never go down. The tricks
-he knows are on Me; tap one and he shows you.
+he knows are on the Pupu tab (Me before Pupu 5.0); tap one and he shows you.
 
 **How do treats work?**
-Each thing you finish puts a treat in his bowl on Me, up to three a day. Drag it
-to him.
+Each thing you finish puts a treat in his bowl, up to three a day. Drag it to
+him. The bowl is on the Pupu tab (Me before Pupu 5.0).
+
+**How do I water Pupu's garden?**
+From Pupu 5.0, each thing you finish is a drop of water, up to twelve a day, and
+animals who visit leave a drop too. Tap a plant to pour one, or hold to keep
+pouring. Plants in flower bring more visitors. Nothing wilts if you stay away.
+
+**When is there a new picture puzzle?**
+From Pupu 5.0, there is one every day, and earlier days' puzzles stay open. A
+puzzle you have not finished stays on the iPhone you started it on; finished ones
+sync with iCloud.
 
 **How do I change the language?**
-Me → Language. Pupu follows your iPhone's language by default, and you can pick
-English or Tiếng Việt there instead.
+Pupu's settings → Language. Pupu follows your iPhone's language by default, and
+you can pick English or Tiếng Việt there instead.
 
 **Will my data survive deleting the app?**
 If iCloud sync is on, yes: reinstall Pupu on an iPhone signed in to the same

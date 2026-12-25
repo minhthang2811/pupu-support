@@ -26,6 +26,9 @@ Pupu. That includes:
   Pupu up;
 - Pupu's friendship hearts and tricks, his postcards, and the stickers you have
   collected and placed in his corner;
+- from version 5.0, his garden (what is planted, who has visited and when you
+  last looked in), the picture puzzles you have started or finished, your best
+  snack-catch score, and when he last had a bath;
 - your language, appearance, sound and haptics choices, and when you last
   opened the app, so he can say hello the right way.
 
@@ -47,10 +50,10 @@ add pictures. That permission lets Pupu add the picture, not see your library.
 ## Your calendar
 
 From version 5.0, Pupu can show the events in your iPhone's calendar beside your
-plan. This is off until you turn on Show my calendar in Pupu's settings, and iOS
-asks for your permission first. iOS calls that permission full access, because it
-has none for reading only. Pupu only reads: he never adds, changes or deletes
-anything in your calendar.
+plan. This is off until you turn on Show my calendar in Pupu's settings (the gear
+on the Pupu tab), and iOS asks for your permission first. iOS calls that
+permission full access, because it has none for reading only. Pupu only reads: he
+never adds, changes or deletes anything in your calendar.
 
 Events are read on your iPhone when you look at a day, to show their names and
 times. Pupu does not store them, sync them to iCloud, show them on widgets, or
@@ -84,9 +87,11 @@ old one left off.
 - **What is synced:** your activities, to-dos, routines and repeats; from version
   4.0 your diary, with its lines and photos; how each day felt; your name, if
   you gave it; settings (appearance, sounds, haptics, reminder settings, day
-  layout); and Pupu's hearts, tricks, postcards, adventures and stickers. Your
-  language choice, when you last opened the app, and notification permission
-  stay on each iPhone.
+  layout); Pupu's hearts, tricks, postcards, adventures and stickers; and from
+  version 5.0 his garden, the picture puzzles you have finished, your best
+  snack-catch score and his last bath. Your language choice, when you last
+  opened the app, a puzzle you have not finished yet, whether Pupu shows your
+  calendar, and the permissions you give him stay on each iPhone.
 - **Where it goes:** Apple's iCloud, into the *private* database of your own
   iCloud account, in a container only Pupu uses. We, the developer, cannot see
   or read it. The contents are stored in encrypted fields, protected with keys
@@ -98,7 +103,8 @@ old one left off.
   service. They carry no part of your plan. The push token is managed by iOS
   and iCloud; Pupu never reads it or sends it anywhere.
 - **Your choice:** sync is on when you are signed in to iCloud. Turn it off in
-  Pupu under Me → Your data → Sync with iCloud, or for all of iCloud under
+  Pupu's settings (the gear on the Pupu tab, or the Me tab before version 5.0)
+  under Your data → Sync with iCloud, or for all of iCloud in the iPhone's
   Settings → your name → iCloud. To delete Pupu's copy in iCloud, use
   Settings → your name → iCloud → Manage Storage → Pupu → Delete Data; Pupu
   then stops syncing and keeps the plan on your iPhone.
@@ -133,7 +139,7 @@ too.
 
 ## Links to this website
 
-Me → About in the app has links to this privacy policy and to the support
+About, in Pupu's settings, has links to this privacy policy and to the support
 page. Tapping one opens Safari; Pupu itself sends nothing. This website is
 hosted by GitHub Pages, so GitHub receives the information any website receives
 when you visit it, such as your IP address, under
