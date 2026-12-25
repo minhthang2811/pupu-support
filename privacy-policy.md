@@ -1,6 +1,6 @@
 # Privacy Policy for Pupu
 
-**Last updated: 24 December 2026**
+**Last updated: 25 December 2026**
 
 Pupu is a day planner with a diary. It keeps your plan and your diary on your
 iPhone and, if you use iCloud, in your own private iCloud, so they can follow you
@@ -43,6 +43,23 @@ page deletes Pupu's copy.
 
 If you save a card, a postcard or a sticker to Photos, iOS asks for permission to
 add pictures. That permission lets Pupu add the picture, not see your library.
+
+## Your calendar
+
+From version 5.0, Pupu can show the events in your iPhone's calendar beside your
+plan. This is off until you turn on Show my calendar in Pupu's settings, and iOS
+asks for your permission first. iOS calls that permission full access, because it
+has none for reading only. Pupu only reads: he never adds, changes or deletes
+anything in your calendar.
+
+Events are read on your iPhone when you look at a day, to show their names and
+times. Pupu does not store them, sync them to iCloud, show them on widgets, or
+send them to us or to anyone else. If you tap + on an event, Pupu makes an
+activity with its name and time; that activity is part of your plan, and is
+stored and synced like any other.
+
+You can turn this off in Pupu's settings at any time, or take the permission back
+in Settings → Pupu → Calendars.
 
 ## Widgets, Lock Screen and Siri
 
