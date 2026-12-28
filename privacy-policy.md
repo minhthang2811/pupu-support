@@ -1,6 +1,6 @@
 # Privacy Policy for Pupu
 
-**Last updated: 25 December 2026**
+**Last updated: 28 December 2026**
 
 Pupu is a day planner with a diary. It keeps your plan and your diary on your
 iPhone and, if you use iCloud, in your own private iCloud, so they can follow you
@@ -29,6 +29,11 @@ Pupu. That includes:
 - from version 5.0, his garden (what is planted, who has visited and when you
   last looked in), the picture puzzles you have started or finished, your best
   snack-catch score, and when he last had a bath;
+- from version 6.0, the letters you write to yourself, the drinks you serve and
+  make up at his stall, the biscuits you have opened, and what he wears;
+- from version 7.0, the flowers you pick or draw, and your bouquets;
+- from version 8.0, your photobooth strips, the pages you colour, what is on your
+  board for the year, and the suitcases you pack;
 - your language, appearance, sound and haptics choices, and when you last
   opened the app, so he can say hello the right way.
 
@@ -46,6 +51,35 @@ page deletes Pupu's copy.
 
 If you save a card, a postcard or a sticker to Photos, iOS asks for permission to
 add pictures. That permission lets Pupu add the picture, not see your library.
+
+## The camera and the photobooth
+
+From version 8.0, Pupu has a photobooth. The first time you step in, iOS asks
+whether Pupu may use the camera. The camera is on only while you are in the
+booth, to show you the mirror and to take the four photos. Pupu does not record
+video or sound. You can say no and use photos you already have instead, picked in
+Apple's own photo picker.
+
+When you print a strip, Pupu keeps a small copy of its four photos, without the
+place they were taken. Photos you take again or leave behind are not kept. If you
+take a strip down, Pupu deletes his copies the next time he opens.
+
+To put you in the middle of the picture, Pupu looks for where faces are in a
+photo, and if you choose a place to stand in, he cuts you out of the background.
+Both are done on your iPhone by Apple's Vision framework. Pupu does not recognize
+who anybody is, does not keep what was found, and does not send it anywhere.
+
+You can take the permission back at any time in Settings → Pupu → Camera.
+
+Photos you pin to your board are picked and kept the same way as diary photos.
+
+## Letters to later
+
+From version 6.0, you can write a letter to yourself for another day. It is part
+of your diary: kept on your iPhone and, if you use iCloud, in your own private
+iCloud. Pupu keeps it closed until its day, and the notification that it has
+arrived never says what is in it. A letter you have not sealed yet stays on the
+iPhone you are writing it on.
 
 ## Your calendar
 
@@ -89,9 +123,14 @@ old one left off.
   you gave it; settings (appearance, sounds, haptics, reminder settings, day
   layout); Pupu's hearts, tricks, postcards, adventures and stickers; and from
   version 5.0 his garden, the picture puzzles you have finished, your best
-  snack-catch score and his last bath. Your language choice, when you last
-  opened the app, a puzzle you have not finished yet, whether Pupu shows your
-  calendar, and the permissions you give him stay on each iPhone.
+  snack-catch score and his last bath; from version 6.0 your sealed letters, his
+  stall, the biscuits you have opened and what he wears; from version 7.0 your
+  flowers and bouquets; and from version 8.0 your photobooth strips with their
+  photos, the pages you colour, your board with its photos, and the suitcases you
+  have packed. Your language choice, when you last opened the app, a letter you
+  have not sealed, a puzzle or a suitcase you have not finished yet, the colours
+  you mix, whether Pupu shows your calendar, and the permissions you give him
+  stay on each iPhone.
 - **Where it goes:** Apple's iCloud, into the *private* database of your own
   iCloud account, in a container only Pupu uses. We, the developer, cannot see
   or read it. The contents are stored in encrypted fields, protected with keys
@@ -123,7 +162,8 @@ If you turn on reminders, Pupu schedules **local notifications** — they are
 created on your device by your device, for activities with a start time and
 to-dos with a due time that you yourself entered. Unless you switch them off,
 there is also one when Pupu gets home from an adventure and a short hello in the
-morning; an evening note is there if you ask for it. Reminders never use a push
+morning, and from version 6.0 one when a letter to yourself arrives; an evening
+note is there if you ask for it. Reminders never use a push
 service; the only push notifications Pupu receives are iCloud's silent ones
 for syncing, described above.
 

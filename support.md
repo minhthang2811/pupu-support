@@ -65,6 +65,14 @@ From Pupu 5.0, there is one every day, and earlier days' puzzles stay open. A
 puzzle you have not finished stays on the iPhone you started it on; finished ones
 sync with iCloud.
 
+**The photobooth can't see me.**
+Pupu needs the camera for that (from Pupu 8.0). Turn it on in Settings → Pupu →
+Camera on your iPhone, or tap "Use photos I have" in the booth.
+
+**Can I read a letter before its day?**
+No. A sealed letter stays closed until the day you chose (from Pupu 6.0). They
+are in the post box on the Diary tab.
+
 **How do I change the language?**
 Pupu's settings → Language. Pupu follows your iPhone's language by default, and
 you can pick English or Tiếng Việt there instead.
