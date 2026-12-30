@@ -1,0 +1,26 @@
+---
+layout: base
+---
+{%- assign s = site.data[page.lang] -%}
+{%- assign card = site.data.postcards | where: "id", page.card | first -%}
+{%- assign said = card[page.lang] -%}
+{%- if page.lang == "vi" -%}{%- assign root = "/vi/" -%}{%- else -%}{%- assign root = "/" -%}{%- endif -%}
+<div class="valley">
+  {% include top.html %}
+  <main class="letter">
+    <article class="postcard" aria-labelledby="place">
+      <img src="{{ '/assets/img/postcards/' | append: page.card | append: '.webp' | relative_url }}" alt="" width="840" height="560">
+      <div class="words">
+        <h1 id="place">{{ s.card.title }} {{ said.place }}</h1>
+        <p class="dear">{{ s.try.dear }}</p>
+        <p>{{ said.note }}</p>
+        <p class="love">{{ s.try.love }}</p>
+      </div>
+    </article>
+    <div class="who">
+      <p>{{ s.card.who }}</p>
+      {% include badge.html from="card" %}
+      <a class="quiet" href="{{ root | relative_url }}#try">{{ s.card.try }}</a>
+    </div>
+  </main>
+</div>

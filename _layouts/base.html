@@ -1,0 +1,90 @@
+{%- assign s = site.data[page.lang] -%}
+{%- if page.card -%}{%- assign card = site.data.postcards | where: "id", page.card | first -%}{%- assign said = card[page.lang] -%}{%- endif -%}
+{%- if page.card -%}
+  {%- capture title -%}{{ s.card.title }} {{ said.place }}{%- endcapture -%}
+  {%- assign description = s.card.description -%}
+  {%- capture share -%}/assets/img/share/{{ page.card }}.jpg{%- endcapture -%}
+{%- else -%}
+  {%- assign title = page.title | default: s.home.title -%}
+  {%- assign description = page.description | default: s.home.description -%}
+  {%- capture share -%}/assets/img/share/home-{{ page.lang }}.jpg{%- endcapture -%}
+{%- endif -%}
+{%- assign here = page.url | replace: "/index.html", "/" | replace: ".html", "" -%}
+{%- if page.lang == "vi" -%}{%- assign en_url = here | replace_first: "/vi/", "/" -%}{%- assign vi_url = here -%}
+{%- else -%}{%- assign en_url = here -%}{%- capture vi_url -%}/vi{{ here }}{%- endcapture -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description | escape }}">
+<link rel="canonical" href="{{ here | absolute_url }}">
+{% unless page.one_language -%}
+<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+<link rel="alternate" hreflang="vi" href="{{ vi_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
+{% endunless -%}
+{%- assign token = site.app.provider_token -%}
+<meta name="apple-itunes-app" content="app-id={{ site.app.id }}{% if token and token != '' %}, affiliate-data=pt={{ token }}&amp;ct=banner-{{ page.lang }}{% endif %}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pupu">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ here | absolute_url }}">
+<meta property="og:image" content="{{ share | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{% if page.lang == 'vi' %}vi_VN{% else %}en_US{% endif %}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBF5EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16131C" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="{{ '/assets/img/icon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/mali-bold.woff2' | relative_url }}" crossorigin>
+<script>
+/* The valley is painted for the visitor's own hour, by the app's own rule
+   (DayMath.partOfDay). ?hour=22 paints another one, to look at. */
+(function () {
+  var asked = new URLSearchParams(location.search).get("hour");
+  var h = asked === null ? new Date().getHours() : Number(asked);
+  document.documentElement.dataset.hour =
+    h >= 5 && h < 12 ? "morning" : h >= 12 && h < 17 ? "afternoon" : h >= 17 && h < 22 ? "evening" : "night";
+})();
+</script>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+{% if page.home -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pupu: Day Planner & Routines",
+  "alternateName": "Pupu",
+  "operatingSystem": "iOS 26.0 or later",
+  "applicationCategory": "LifestyleApplication",
+  "description": {{ description | jsonify }},
+  "inLanguage": ["en", "vi"],
+  "image": {{ '/assets/img/icon.png' | absolute_url | jsonify }},
+  "screenshot": {{ '/assets/img/shots/' | append: page.lang | append: '-01.webp' | absolute_url | jsonify }},
+  "url": {{ here | absolute_url | jsonify }},
+  "installUrl": "https://apps.apple.com/app/id{{ site.app.id }}",
+  "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" }
+}
+</script>
+{% endif -%}
+</head>
+<body{% if page.home %} class="home"{% elsif page.card %} class="sent"{% endif %}>
+{{ content }}
+<footer class="foot">
+  <nav aria-label="Pupu">
+    <a href="{{ '/support' | relative_url }}">{{ s.foot.support }}</a>
+    <a href="{{ '/privacy-policy' | relative_url }}">{{ s.foot.privacy }}</a>
+    {% unless page.one_language -%}
+    {%- if page.lang == "en" %}{% assign other_url = vi_url %}{% else %}{% assign other_url = en_url %}{% endif -%}
+    <a href="{{ other_url | relative_url }}" lang="{{ s.other.lang }}" hreflang="{{ s.other.lang }}">{{ s.other.label }}</a>
+    {%- endunless %}
+  </nav>
+  <p>{{ s.foot.legal }}</p>
+</footer>
+</body>
+</html>

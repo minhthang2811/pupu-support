@@ -1,0 +1,11 @@
+{%- assign s = site.data[page.lang] -%}
+{%- if page.lang == "vi" -%}{%- assign root = "/vi/" -%}{%- else -%}{%- assign root = "/" -%}{%- endif -%}
+{%- assign here = page.url | replace: "/index.html", "/" | replace: ".html", "" -%}
+{%- if page.lang == "vi" -%}{%- assign other_url = here | replace_first: "/vi/", "/" -%}{%- else -%}{%- capture other_url -%}/vi{{ here }}{%- endcapture -%}{%- endif -%}
+<header class="top">
+  <a class="mark" href="{{ root | relative_url }}"><img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="40" height="40">Pupu</a>
+  <nav>
+    <a href="{{ '/support' | relative_url }}">{{ s.nav_support }}</a>
+    {% unless page.one_language %}<a href="{{ other_url | relative_url }}" lang="{{ s.other.lang }}" hreflang="{{ s.other.lang }}">{{ s.other.label }}</a>{% endunless %}
+  </nav>
+</header>

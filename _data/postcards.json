@@ -1,0 +1,134 @@
+[
+ {
+  "id": "hoian",
+  "en": {
+   "place": "Hội An",
+   "note": "The lanterns came on one by one at dusk. I bought you one — it’s glowing in my paw as I write."
+  },
+  "vi": {
+   "place": "Hội An",
+   "note": "Chiều xuống, đèn lồng sáng lên từng chiếc một. Pupu mua cho bạn một cái — đang sáng lung linh trong tay Pupu nè."
+  }
+ },
+ {
+  "id": "sapa",
+  "en": {
+   "place": "Sa Pa",
+   "note": "I rode a cable car over a sea of clouds to the roof of Indochina. Way up here, the sunrise is pink!"
+  },
+  "vi": {
+   "place": "Sa Pa",
+   "note": "Pupu đi cáp treo trên biển mây lên tận nóc nhà Đông Dương. Trên này bình minh màu hồng lận!"
+  }
+ },
+ {
+  "id": "halong",
+  "en": {
+   "place": "Hạ Long Bay",
+   "note": "I sailed between giant stone islands on a boat with orange sails. The water was as green as a jelly sweet."
+  },
+  "vi": {
+   "place": "vịnh Hạ Long",
+   "note": "Pupu đi thuyền buồm cam len giữa những đảo đá khổng lồ. Nước xanh như viên kẹo thạch luôn."
+  }
+ },
+ {
+  "id": "dalat",
+  "en": {
+   "place": "Đà Lạt",
+   "note": "I picked a whole basket of strawberries in the morning mist. The pine hills smell amazing. I saved the biggest one for you!"
+  },
+  "vi": {
+   "place": "Đà Lạt",
+   "note": "Pupu hái nguyên một giỏ dâu trong sương sớm. Đồi thông thơm ơi là thơm. Quả to nhất Pupu để dành cho bạn nha!"
+  }
+ },
+ {
+  "id": "hue",
+  "en": {
+   "place": "Huế",
+   "note": "A dragon boat on the Perfume River, with lanterns floating all around. I set one adrift and made a wish for you."
+  },
+  "vi": {
+   "place": "Huế",
+   "note": "Đi thuyền rồng trên sông Hương, hoa đăng trôi khắp nơi. Pupu thả một chiếc và ước cho bạn đó nha."
+  }
+ },
+ {
+  "id": "saigon",
+  "en": {
+   "place": "Saigon",
+   "note": "Saigon at night is all lights and motorbikes and the smell of bánh mì. I had two. Okay, three."
+  },
+  "vi": {
+   "place": "Sài Gòn",
+   "note": "Sài Gòn về đêm toàn đèn với xe máy, thơm mùi bánh mì nóng. Pupu ăn hai ổ. Thôi được rồi, ba ổ."
+  }
+ },
+ {
+  "id": "cafe",
+  "en": {
+   "place": "a Hanoi café",
+   "note": "Tiny stool, iced milk coffee, a warm croissant. I saved you the seat next to me."
+  },
+  "vi": {
+   "place": "quán cà phê Hà Nội",
+   "note": "Ghế nhựa nhỏ xinh, ly cà phê sữa đá, bánh sừng bò còn ấm. Pupu giữ chỗ bên cạnh cho bạn rồi nha."
+  }
+ },
+ {
+  "id": "fuji",
+  "en": {
+   "place": "Mount Fuji",
+   "note": "Cherry blossoms, a red pagoda, and Mount Fuji wearing its snow hat. Petals kept landing on my nose. I let them."
+  },
+  "vi": {
+   "place": "núi Phú Sĩ",
+   "note": "Hoa anh đào, ngôi tháp đỏ, và núi Phú Sĩ đội mũ tuyết. Cánh hoa cứ đậu lên mũi Pupu hoài. Pupu để yên cho đậu luôn."
+  }
+ },
+ {
+  "id": "paris",
+  "en": {
+   "place": "Paris",
+   "note": "I had a croissant for breakfast, a croissant for lunch and — don’t tell anyone — a croissant for tea. At night the Eiffel Tower twinkles!"
+  },
+  "vi": {
+   "place": "Paris",
+   "note": "Sáng Pupu ăn bánh sừng bò, trưa ăn bánh sừng bò, xế chiều — bạn đừng kể ai nha — lại ăn bánh sừng bò. Tối tới tháp Eiffel còn lấp lánh nữa nè!"
+  }
+ },
+ {
+  "id": "iceland",
+  "en": {
+   "place": "Iceland",
+   "note": "I made friends with the puffins. They have orange beaks and walk like they’re late for something. We watched the waves together."
+  },
+  "vi": {
+   "place": "Iceland",
+   "note": "Pupu làm quen với mấy bạn hải âu cổ rụt. Mỏ cam cam, đi lạch bạch như sắp trễ hẹn. Tụi Pupu ngồi ngắm sóng với nhau nè."
+  }
+ },
+ {
+  "id": "aurora",
+  "en": {
+   "place": "the northern lights",
+   "note": "The sky danced in green and purple all night. I wrapped up in my scarf and watched until my nose went cold."
+  },
+  "vi": {
+   "place": "xứ cực quang",
+   "note": "Cả bầu trời nhảy múa xanh tím suốt đêm. Pupu quấn khăn ngồi ngắm tới khi mũi lạnh cóng luôn."
+  }
+ },
+ {
+  "id": "moon",
+  "en": {
+   "place": "the moon",
+   "note": "I’m on the MOON! I can jump so high here. I planted a flag with a paw print and waved at you from up here."
+  },
+  "vi": {
+   "place": "mặt trăng",
+   "note": "Pupu lên MẶT TRĂNG rồi! Ở đây nhảy cao ơi là cao. Pupu cắm lá cờ hình dấu chân và vẫy bạn từ trên này nè."
+  }
+ }
+]

@@ -1,0 +1,13 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign paths = "/,/vi/,/support,/privacy-policy" | split: "," %}
+{%- for path in paths %}
+  <url><loc>{{ path | absolute_url }}</loc></url>
+{%- endfor %}
+{%- for card in site.data.postcards %}
+  <url><loc>{{ '/card/' | append: card.id | absolute_url }}</loc></url>
+  <url><loc>{{ '/vi/card/' | append: card.id | absolute_url }}</loc></url>
+{%- endfor %}
+</urlset>

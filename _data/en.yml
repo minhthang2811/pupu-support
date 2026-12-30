@@ -1,0 +1,96 @@
+name: English
+other: { lang: vi, label: "Tiếng Việt", offer: "Pupu nói tiếng Việt nữa nè.", offer_link: "Xem bản tiếng Việt" }
+nav_support: Support
+store_alt: Download on the App Store
+
+home:
+  title: "Pupu: a cute day planner for iPhone, with a puppy"
+  description: "Plan a gentle day, finish three things, and Pupu goes exploring and sends you a postcard. Free, with no ads, no account and no streaks to break."
+  headline: A day planner that comes with a puppy
+  sub: Put your day into morning, afternoon and evening. Finish three things, and Pupu goes exploring and sends you a postcard.
+  free: Free. No account, no ads, no tracking.
+  scan: "Scan with your iPhone, or search the App Store for <strong>Pupu day planner</strong>"
+  search: "Or search the App Store for <strong>Pupu day planner</strong>"
+
+try:
+  title: Try it now
+  tasks: [Drink a glass of water, Stretch for a minute, Reply to one message]
+  says:
+    - "Finish three things and I’ll go exploring!"
+    - "One down! Two more and I’m off on an adventure."
+    - "One more thing — my backpack’s ready!"
+    - "Backpack packed — off I go!"
+  away: Pupu is out exploring
+  back: "I’m back! I brought you something."
+  dear: Dear friend,
+  love: Love, Pupu
+  from: A postcard from
+  send: Send to a friend
+  copied: Link copied
+  again: Another trip
+  after: "In the app he’s away for about half an hour, and there are 83 places to hear from."
+  share_text: "Pupu sent you a postcard from"
+
+day:
+  title: Plan a day, not a timetable
+  text: Most planners hand you a timetable and expect you to defend it. Pupu asks for less. Give a few things a clock time if they need one, and leave the rest loose.
+  parts:
+    - { name: Morning, hour: morning, things: [Water the plants, "Morning walk, 7:30"] }
+    - { name: Afternoon, hour: afternoon, things: ["Lunch with Linh, 12:30", Call the dentist] }
+    - { name: Evening, hour: evening, things: [Cook something warm, Fold the laundry] }
+    - { name: Goodnight, hour: night, things: ["Your diary page has written itself"] }
+
+shots:
+  title: Inside the app
+  alts:
+    - "The Today screen in the morning: a painted valley, the week, and the morning’s things to do"
+    - "Three things done, and a card says Pupu is off on an adventure"
+    - "A postcard from Hội An with Pupu’s note on the back"
+    - "Pupu’s garden in flower, with a squirrel at the gate"
+    - "A diary page with what was done, how it felt and two photos"
+    - "The colouring book and the photobooth"
+    - "A capsule opening on a golden gramophone sticker"
+    - "Pupu’s widgets on the Home Screen, with things to tick off"
+    - "A day’s list in morning, afternoon and evening"
+    - "The to-do list, with Pupu in four of his outfits"
+
+finds:
+  title: What you finish comes back as something small
+  cards: { title: 83 postcards, text: "From all 34 of Vietnam’s provinces and cities, and from as far as Iceland and the moon." }
+  garden: { title: 54 plants, text: Everything you finish is a drop of water for his garden. Animals drop by when it flowers. }
+  stickers: { title: 288 stickers, text: "They come out of the capsule machine, up to 12 a day. You can earn them. You can’t buy them." }
+
+calm:
+  title: Miss a day, and nothing breaks
+  text: There are no streaks. A repeat you missed is simply past, the garden never wilts, and nothing you’ve collected is taken away. Pupu is just glad you’re back.
+
+faq:
+  title: Good to know
+  items:
+    - q: Is it really free?
+      a: Yes. There’s no subscription, nothing to buy inside the app, and no ads.
+    - q: Which iPhones does it work on?
+      a: iPhone 11 or later, and iPhone SE (2nd generation) or later, running iOS 26 or later.
+    - q: Is there a version for Android or iPad?
+      a: Not now. Pupu is made for iPhone.
+    - q: Where does what I write go?
+      a: "It stays on your iPhone and, if you use iCloud, in your own private iCloud, so it follows you to your next iPhone. There’s no account and no Pupu server. The <a href=\"PRIVACY\">privacy policy</a> has the details."
+    - q: Does it work offline?
+      a: Yes. Your plan is on your iPhone, and iCloud catches up when you’re online again.
+    - q: Which languages does Pupu speak?
+      a: English and Vietnamese.
+
+end:
+  title: Pupu would love to meet you
+  button: Get Pupu on the App Store
+
+card:
+  title: "A postcard from"
+  description: "Pupu went exploring and wrote to you. He’s a puppy who lives in a day planner for iPhone."
+  who: "Pupu is a puppy who lives in a day planner. When you finish three things in a day, he goes exploring and writes home."
+  try: Send him exploring yourself
+
+foot:
+  support: Support
+  privacy: Privacy policy
+  legal: Apple, the Apple logo, App Store and iPhone are trademarks, and iCloud is a service mark, of Apple Inc., registered in the U.S. and other countries.
