@@ -1,0 +1,2 @@
+{%- assign token = site.app.provider_token -%}
+https://apps.apple.com/app/id{{ site.app.id }}{% if token and token != "" %}?pt={{ token }}&amp;ct={{ include.from }}-{{ page.lang }}&amp;mt=8{% endif %}

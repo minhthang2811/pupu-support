@@ -1,3 +1,11 @@
+---
+layout: page
+title: "Pupu Support"
+description: "Answers to common questions about Pupu, the day planner for iPhone with a puppy, and how to get help."
+pose: letter
+one_language: true
+---
+
 # Pupu Support
 
 ## Getting help
@@ -16,7 +24,7 @@ Me tab. "Pupu's settings" below means that page.
 On your iPhone, and in your own private iCloud if you are signed in to iCloud
 (from Pupu 2.6). There is no Pupu account and no Pupu server; nobody but you
 can read it. Pupu's settings → Your data shows where it is and whether it is
-synced. See the [Privacy Policy](./privacy-policy.md).
+synced. See the [Privacy Policy](./privacy-policy).
 
 **How do I move Pupu to a new iPhone?**
 On the old iPhone, open Pupu once with Pupu 2.6 or later, so everything is in

@@ -1,13 +1,26 @@
-# GitHub Pages config for the Pupu support site.
+# GitHub Pages config for the Pupu site.
 #
 # Pages builds the root of `main`, so the published URLs are
-# https://minhthang2811.github.io/pupu-support/<page>. Apple requires a
-# reachable Privacy Policy URL and a Support URL on every App Store listing,
-# and this is the cheapest way to own both without running a server. The app's
-# own code is in a private repository, which Pages will not serve on a free
-# plan — hence this separate public one.
+# https://minhthang2811.github.io/pupu-support/<page>. The App Store listing
+# and the app itself link to the home page, /support and /privacy-policy:
+# never move those three.
 title: Pupu
-description: A visual day planner for iPhone.
-theme: jekyll-theme-minimal
+description: A day planner for iPhone that comes with a puppy.
+url: https://minhthang2811.github.io
+baseurl: /pupu-support
+
+app:
+  id: "6815164911"
+  # From App Store Connect → Analytics → Acquisition → Campaigns → +. The link
+  # it makes has pt=<number>: put that number here and every link on the site
+  # is counted by campaign (site-en, site-vi, card-en, card-vi). Empty is
+  # fine: the links work, they are just not told apart.
+  provider_token: ""
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }
+
 exclude:
   - README.md
+  - tools

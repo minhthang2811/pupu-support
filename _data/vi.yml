@@ -1,0 +1,96 @@
+name: Tiếng Việt
+other: { lang: en, label: "English" }
+nav_support: Hỗ trợ
+store_alt: Tải về trên App Store
+
+home:
+  title: "Pupu: app lên kế hoạch dễ thương cho iPhone, có bé cún"
+  description: "Lên kế hoạch nhẹ nhàng, xong ba việc là Pupu đi khám phá rồi gửi bưu thiếp về cho bạn. Miễn phí, không quảng cáo, không tài khoản, không có chuỗi ngày nào để đứt."
+  headline: Lên kế hoạch mỗi ngày cùng một bé cún
+  sub: Xếp ngày của bạn vào sáng, chiều, tối. Xong ba việc là Pupu đi khám phá, rồi gửi bưu thiếp về cho bạn nè.
+  free: Miễn phí. Không tài khoản, không quảng cáo, không theo dõi.
+  scan: "Quét bằng iPhone, hoặc tìm <strong>Pupu day planner</strong> trên App Store nha"
+  search: "Hoặc tìm <strong>Pupu day planner</strong> trên App Store nha"
+
+try:
+  title: Thử luôn nè
+  tasks: [Uống một ly nước, Vươn vai một phút, Trả lời một tin nhắn]
+  says:
+    - "Xong ba việc là Pupu đi phiêu lưu nha!"
+    - "Xong một rồi! Thêm hai việc nữa là Pupu lên đường."
+    - "Thêm một việc nữa thôi — ba lô sẵn sàng rồi nè!"
+    - "Ba lô xong rồi — Pupu đi đây!"
+  away: Pupu đang đi khám phá
+  back: "Pupu về rồi! Có quà cho bạn nè."
+  dear: Bạn ơi,
+  love: Thương bạn, Pupu
+  from: Bưu thiếp từ
+  send: Gửi cho bạn bè
+  copied: Đã chép liên kết
+  again: Đi chuyến nữa
+  after: "Trong app, Pupu đi khoảng nửa tiếng mới về, và có tới 83 nơi để ghé đó."
+  share_text: "Pupu gửi cho bạn một tấm bưu thiếp từ"
+
+day:
+  title: Ngày có nhịp, không cần lịch cứng
+  text: Nhiều app đưa cho bạn một thời khoá biểu rồi bắt bạn chạy theo. Pupu đòi ít hơn thôi. Việc nào cần giờ thì gắn giờ, còn lại cứ để thong thả nha.
+  parts:
+    - { name: Sáng, hour: morning, things: [Tưới cây, "Đi bộ, 7:30"] }
+    - { name: Chiều, hour: afternoon, things: ["Ăn trưa với Linh, 12:30", Gọi nha sĩ] }
+    - { name: Tối, hour: evening, things: [Nấu món gì ấm bụng, Xếp quần áo] }
+    - { name: Ngủ ngon, hour: night, things: ["Trang nhật ký tự viết xong rồi nè"] }
+
+shots:
+  title: Bên trong app có gì
+  alts:
+    - "Màn hình Hôm nay buổi sáng: thung lũng vẽ tay, tuần này, và những việc buổi sáng"
+    - "Xong ba việc, một tấm thẻ báo Pupu lên đường phiêu lưu"
+    - "Bưu thiếp từ Hội An, mặt sau có lời Pupu viết"
+    - "Vườn của Pupu đang nở hoa, có bạn sóc đứng ở cổng"
+    - "Một trang nhật ký: đã làm gì, thấy sao, và hai tấm ảnh"
+    - "Sách tô màu và tiệm ảnh"
+    - "Mở trứng gacha được sticker máy hát vàng"
+    - "Widget của Pupu ngoài Màn hình chính, đánh dấu xong ngay tại đó"
+    - "Danh sách một ngày chia theo sáng, chiều, tối"
+    - "Danh sách cần làm, và Pupu trong bốn bộ đồ"
+
+finds:
+  title: Xong việc nào, có quà nhỏ việc đó
+  cards: { title: 83 tấm bưu thiếp, text: "Từ đủ 34 tỉnh thành Việt Nam, tới tận Iceland và cả mặt trăng luôn." }
+  garden: { title: 54 loài cây, text: "Xong mỗi việc là vườn có thêm một giọt nước. Hoa nở thì các bạn thú ghé chơi nè." }
+  stickers: { title: 288 sticker, text: "Nằm trong trứng gacha, tối đa 12 trứng một ngày. Chỉ có thể kiếm được, không mua được đâu nha." }
+
+calm:
+  title: Lỡ một hôm cũng không sao đâu nha
+  text: "Ở đây không có chuỗi ngày nào để đứt. Việc lặp lại lỡ rồi thì thôi, vườn không héo, và món gì bạn đã có thì vẫn là của bạn. Bạn quay lại là Pupu vui rồi."
+
+faq:
+  title: Có thể bạn muốn biết
+  items:
+    - q: Miễn phí thiệt hả?
+      a: "Thiệt đó. Không thuê bao, không bán gì trong app, không quảng cáo."
+    - q: iPhone nào dùng được?
+      a: "iPhone 11 trở lên, hoặc iPhone SE (thế hệ 2) trở lên, chạy iOS 26 trở lên nha."
+    - q: Có bản cho Android hay iPad không?
+      a: "Bây giờ thì chưa. Pupu chỉ ở trên iPhone thôi nè."
+    - q: Những gì mình viết được cất ở đâu?
+      a: "Trên iPhone của bạn, và trong iCloud riêng của bạn nếu bạn dùng iCloud, nên đổi iPhone vẫn còn nguyên. Không có tài khoản, cũng không có máy chủ nào của Pupu. Chi tiết nằm trong <a href=\"PRIVACY\">chính sách quyền riêng tư</a> (tiếng Anh) nhé."
+    - q: Không có mạng có dùng được không?
+      a: "Được chứ. Kế hoạch nằm ngay trên iPhone, có mạng lại thì iCloud tự cập nhật nha."
+    - q: Pupu nói tiếng gì?
+      a: "Tiếng Việt và tiếng Anh."
+
+end:
+  title: Pupu mong gặp bạn lắm đó
+  button: Tải Pupu trên App Store
+
+card:
+  title: "Bưu thiếp từ"
+  description: "Pupu đi khám phá và viết thư cho bạn nè. Pupu là bé cún sống trong một app lên kế hoạch cho iPhone."
+  who: "Pupu là bé cún sống trong một app lên kế hoạch. Bạn xong ba việc trong ngày là Pupu đi khám phá, rồi viết thư về nhà nè."
+  try: Rủ Pupu đi khám phá nào
+
+foot:
+  support: Hỗ trợ (tiếng Anh)
+  privacy: Quyền riêng tư (tiếng Anh)
+  legal: Apple, logo Apple, App Store và iPhone là nhãn hiệu, iCloud là nhãn hiệu dịch vụ của Apple Inc., đã đăng ký tại Hoa Kỳ và các quốc gia khác.

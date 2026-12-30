@@ -1,0 +1,1 @@
+<picture class="{{ include.class }}"><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/pupu/' | append: include.pose | append: '-still.webp' | relative_url }}"><img src="{{ '/assets/img/pupu/' | append: include.pose | append: '.webp' | relative_url }}" alt="{{ include.alt }}" width="420" height="420"{% if include.lazy %} loading="lazy"{% endif %}></picture>

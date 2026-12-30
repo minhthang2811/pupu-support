@@ -1,3 +1,11 @@
+---
+layout: page
+title: "Privacy Policy for Pupu"
+description: "Pupu collects nothing. What the app keeps on your iPhone and in your own iCloud, and what it never does."
+pose: sleep
+one_language: true
+---
+
 # Privacy Policy for Pupu
 
 **Last updated: 28 December 2026**

@@ -1,0 +1,134 @@
+---
+layout: base
+---
+{%- assign s = site.data[page.lang] -%}
+{%- capture privacy -%}{{ '/privacy-policy' | relative_url }}{%- endcapture -%}
+<div class="valley">
+  {% include top.html %}
+  {% if page.lang == "en" %}<p class="offer" id="offer" lang="vi" hidden>{{ s.other.offer }} <a href="{{ '/vi/' | relative_url }}" hreflang="vi">{{ s.other.offer_link }}</a></p>{% endif %}
+  <main class="hero">
+    <div class="hello">
+      <h1>{{ s.home.headline }}</h1>
+      <p class="lead">{{ s.home.sub }}</p>
+      <div class="get">
+        {% include badge.html from="site" %}
+        <div>
+          <p class="free">{{ s.home.free }}</p>
+          <p class="scan">{{ s.home.scan }}</p>
+          <p class="find">{{ s.home.search }}</p>
+        </div>
+        <img class="qr" src="{{ '/assets/img/qr.svg' | relative_url }}" alt="" width="84" height="84">
+      </div>
+    </div>
+
+    <section class="stage" id="try" aria-labelledby="try-title">
+      <div class="today" id="today">
+        <div class="company">
+          <p class="says" id="says" aria-live="polite">{{ s.try.says[0] }}</p>
+          {% include pupu.html pose="wave" class="live" alt="Pupu" %}
+        </div>
+        <div class="paper">
+          <h2 id="try-title">{{ s.try.title }}</h2>
+          <ul>
+            {% for task in s.try.tasks %}<li><label><input type="checkbox" autocomplete="off"><span>{{ task }}</span></label></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+      <div class="arrived" id="arrived" hidden>
+        <div class="company">
+          <p class="says">{{ s.try.back }}</p>
+          {% include pupu.html pose="postcard" class="live" alt="Pupu" lazy=true %}
+        </div>
+        <article class="postcard" id="postcard" tabindex="-1" aria-labelledby="place">
+          <img id="photo" alt="" width="840" height="560">
+          <div class="words">
+            <h2 id="place"></h2>
+            <p id="note"></p>
+            <p class="love">{{ s.try.love }}</p>
+          </div>
+        </article>
+        <div class="acts">
+          <button class="main" type="button" id="send">{{ s.try.send }}</button>
+          <button type="button" id="again">{{ s.try.again }}</button>
+        </div>
+        <p class="after">{{ s.try.after }}</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section class="day" aria-labelledby="day-title">
+  <div class="head">
+    <h2 id="day-title">{{ s.day.title }}</h2>
+    <p>{{ s.day.text }}</p>
+  </div>
+  <ol class="hours">
+    {% for part in s.day.parts %}<li class="{{ part.hour }}">
+      <h3>{{ part.name }}</h3>
+      <ul>{% for thing in part.things %}<li>{{ thing }}</li>{% endfor %}</ul>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="shots" aria-labelledby="shots-title">
+  <h2 id="shots-title">{{ s.shots.title }}</h2>
+  <div class="reel" tabindex="0" role="region" aria-labelledby="shots-title">
+    {% for alt in s.shots.alts %}{% capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture -%}
+    <img src="{{ '/assets/img/shots/' | append: page.lang | append: '-' | append: n | append: '.webp' | relative_url }}" alt="{{ alt | escape }}" width="560" height="1217" loading="lazy">
+    {% endfor %}
+  </div>
+</section>
+
+<section class="finds" aria-labelledby="finds-title">
+  <h2 id="finds-title">{{ s.finds.title }}</h2>
+  <div class="find-cards">
+    <div class="fan">
+      {% assign fan = "sapa,moon,hoian" | split: "," %}{% for id in fan %}<img src="{{ '/assets/img/postcards/' | append: id | append: '.webp' | relative_url }}" alt="" width="840" height="560" loading="lazy">
+      {% endfor %}
+    </div>
+    <div class="say"><h3>{{ s.finds.cards.title }}</h3><p>{{ s.finds.cards.text }}</p></div>
+  </div>
+  <div class="find-stickers">
+    <div class="say"><h3>{{ s.finds.stickers.title }}</h3><p>{{ s.finds.stickers.text }}</p></div>
+    <div class="pile">
+      {% assign pile = "bubbletea,gramophone,narwhal,hoianlantern,rocket,goldenbone,strawberry,unicorn,banhmi,hotairballoon,origami,nonla" | split: "," %}{% for id in pile %}<img src="{{ '/assets/img/things/item-' | append: id | append: '.webp' | relative_url }}" alt="" width="200" height="200" loading="lazy">
+      {% endfor %}
+    </div>
+  </div>
+  <div class="find-garden">
+    <div class="say"><h3>{{ s.finds.garden.title }}</h3><p>{{ s.finds.garden.text }}</p></div>
+    <div class="bed">
+      {% assign bed = "plant-sunflower,plant-tulip,guest-cat,plant-lotus,plant-apricot,guest-duckling,plant-hydrangea,plant-lavender,guest-hedgehog,plant-peach,plant-strawberry,guest-redpanda,plant-moonflower,plant-rose" | split: "," %}{% for id in bed %}<img src="{{ '/assets/img/things/' | append: id | append: '.webp' | relative_url }}" alt="" width="240" height="240" loading="lazy">
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="calm" aria-labelledby="calm-title">
+  {% include pupu.html pose="sleep" class="nap" alt="" lazy=true %}
+  <div><h2 id="calm-title">{{ s.calm.title }}</h2>
+  <p>{{ s.calm.text }}</p></div>
+</section>
+
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">{{ s.faq.title }}</h2>
+  <div>
+    {% for item in s.faq.items %}<details><summary>{{ item.q }}</summary><p>{{ item.a | replace: "PRIVACY", privacy }}</p></details>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="end" aria-labelledby="end-title">
+  <div>
+    <h2 id="end-title">{{ s.end.title }}</h2>
+    <a class="button" href="{% include store-url.txt from='site-end' %}">{{ s.end.button }}</a>
+    <p>{{ s.home.search }}</p>
+  </div>
+</section>
+
+<script type="application/json" id="cards">{"cards": [{% for c in site.data.postcards %}{% assign said = c[page.lang] %}{"id": {{ c.id | jsonify }}, "place": {{ said.place | jsonify }}, "note": {{ said.note | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+"img": {{ '/assets/img/' | relative_url | jsonify }}, "link": {% if page.lang == "vi" %}{{ '/vi/card/' | absolute_url | jsonify }}{% else %}{{ '/card/' | absolute_url | jsonify }}{% endif %},
+"says": {{ s.try.says | jsonify }}, "away": {{ s.try.away | jsonify }}, "from": {{ s.try.from | jsonify }}, "shareText": {{ s.try.share_text | jsonify }}, "copied": {{ s.try.copied | jsonify }}, "send": {{ s.try.send | jsonify }}}</script>
+<script src="{{ '/assets/site.js' | relative_url }}" defer></script>
