@@ -81,6 +81,17 @@ Camera on your iPhone, or tap "Use photos I have" in the booth.
 No. A sealed letter stays closed until the day you chose (from Pupu 6.0). They
 are in the post box on the Diary tab.
 
+**How do I get my own weather in Pupu's valley?**
+From Pupu 10.0, tap the gear on the Pupu tab, then Sky over the valley, and pick a
+province or any town. Pupu only needs your location if you choose Near you. With no
+place, the valley follows a picture-book year.
+
+**How do I turn the sounds off?**
+Tap the speaker at the top of any tab: everything goes quiet, and another tap
+brings it back. Under What you hear, in Pupu's settings, birds and rain, music,
+taps and Pupu himself each have a switch. Pupu also keeps to your iPhone's silent
+switch, and stays quiet while your own music plays.
+
 **How do I change the language?**
 Pupu's settings → Language. Pupu follows your iPhone's language by default, and
 you can pick English or Tiếng Việt there instead.
