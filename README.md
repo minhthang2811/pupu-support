@@ -61,12 +61,14 @@ languages, in dark mode, and tick the three things with a real tap.
 
 ## Keeping the privacy policy true
 
-The policy says Pupu sends nothing to anyone but the user's own iCloud. Pupu is
-a native SwiftUI app with no networking code of its own and no third-party
+The policy says Pupu talks only to Apple: the user's own iCloud and, from 10.0,
+Apple Weather and Apple Maps for a place the user picks. Pupu is a native SwiftUI app with no networking code of its own and no third-party
 SDKs, so that holds as long as:
 
 - the only way out is a link the user taps in Pupu's settings → About, which
   Safari opens, or a card they share themselves;
+- weather (from 10.0) comes from WeatherKit alone, asked for with a point rounded
+  to 0.1°, and the place is never synced or sent anywhere else;
 - icon suggestions keep using Apple's on-device Foundation Models and nothing
   that runs in the cloud;
 - reminders stay local notifications;
@@ -74,7 +76,8 @@ SDKs, so that holds as long as:
   (`iCloud.com.minhthang.pupu`), with the plan in encrypted fields, and the
   only push is CloudKit's silent sync notification.
 
-Because the developer cannot read a user's private CloudKit database, App
+Because the developer cannot read a user's private CloudKit database, and never
+receives the place or the location, App
 Store Connect's App Privacy answer stays "Data Not Collected".
 
 If any of that changes, the privacy policy here, the App Review notes and the

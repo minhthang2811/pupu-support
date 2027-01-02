@@ -8,7 +8,7 @@ one_language: true
 
 # Privacy Policy for Pupu
 
-**Last updated: 28 December 2026**
+**Last updated: 2 January 2027**
 
 Pupu is a day planner with a diary. It keeps your plan and your diary on your
 iPhone and, if you use iCloud, in your own private iCloud, so they can follow you
@@ -17,9 +17,10 @@ to a new iPhone.
 ## What Pupu collects
 
 **Nothing.** Pupu has no servers of its own, no accounts, and no analytics. No
-data about you or your use of the app is ever sent to us or to anyone else. The
-only place Pupu sends anything is your own iCloud, as described under
-[iCloud sync](#icloud-sync) below.
+data about you or your use of the app is ever sent to us. Pupu talks to Apple, and
+to nobody else, for two things, both of them up to you: your own iCloud, as
+described under [iCloud sync](#icloud-sync), and the weather, if you pick a place
+for it, as described under [The weather and your place](#the-weather-and-your-place).
 
 ## What Pupu stores, and where
 
@@ -42,6 +43,8 @@ Pupu. That includes:
 - from version 7.0, the flowers you pick or draw, and your bouquets;
 - from version 8.0, your photobooth strips, the pages you colour, what is on your
   board for the year, and the suitcases you pack;
+- from version 10.0, the place you picked for the weather, if you picked one, and
+  the last weather heard for it;
 - your language, appearance, sound and haptics choices, and when you last
   opened the app, so he can say hello the right way.
 
@@ -106,6 +109,29 @@ stored and synced like any other.
 You can turn this off in Pupu's settings at any time, or take the permission back
 in Settings → Pupu → Calendars.
 
+## The weather and your place
+
+From version 10.0, the valley behind Pupu's screens can have the weather of a real
+place. This is off until you pick one, under Sky over the valley in Pupu's settings.
+
+- **A province or a town.** You choose it by name, and Pupu never asks where you
+  are. When you type a town, what you type is sent to Apple Maps to find it.
+- **Near you.** Only if you tap this does iOS ask whether Pupu may use your
+  location, and Pupu asks for your approximate location, not your exact one. You
+  can say no and pick a place from the list instead. Pupu looks only while the app
+  is open, when it is time to ask for the weather again.
+
+To ask for the weather, Pupu sends Apple Weather a point on the map, rounded to a
+tenth of a degree (about 11 km), about once an hour while the app is in use. Pupu
+adds nothing else: no name, and nothing from your plan. Apple handles the request
+under [Apple's privacy policy](https://www.apple.com/legal/privacy/). We never
+receive your place or your location.
+
+The place and its weather stay on the iPhone you picked them on. They are not
+synced to iCloud by Pupu, and not shown on widgets or on anything you share. Pick
+The picture-book year to go back to having none, or take the permission back in
+Settings → Pupu → Location.
+
 ## Widgets, Lock Screen and Siri
 
 For its widgets, Pupu keeps a small copy of the day (the names of your next
@@ -137,7 +163,8 @@ old one left off.
   photos, the pages you colour, your board with its photos, and the suitcases you
   have packed. Your language choice, when you last opened the app, a letter you
   have not sealed, a puzzle or a suitcase you have not finished yet, the colours
-  you mix, whether Pupu shows your calendar, and the permissions you give him
+  you mix, the place you picked for the weather, what you hear in the valley and
+  how loud, whether Pupu shows your calendar, and the permissions you give him
   stay on each iPhone.
 - **Where it goes:** Apple's iCloud, into the *private* database of your own
   iCloud account, in a container only Pupu uses. We, the developer, cannot see
